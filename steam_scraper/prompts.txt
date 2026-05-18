@@ -1,0 +1,12 @@
+AI Tool Usage - Claude (Anthropic)
+
+During the development of this project, Claude AI was used occasionally 
+for guidance and debugging assistance. Below are the key areas where it was consulted:
+
+1. BeautifulSoup CSS selectors - asked which selectors to use for Steam search results
+2. MongoDB aggregation syntax - asked for help with the group and sort pipeline syntax
+3. Debugging connection errors - asked for help resolving SSL and dotenv loading issues
+
+All core logic, business objective, data cleaning decisions, and project 
+structure were designed independently. The scraping approach, choice of 
+Steam as the data source, and the five analysis queries were self-directed.
